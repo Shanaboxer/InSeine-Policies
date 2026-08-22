@@ -53,7 +53,7 @@ not a licence restriction, and it is described in the Privacy Policy.
 
 ## 5. Refunds and cancellation
 
-If In'Seine Full does not work for you, email support@inseine.co.uk within **30
+If In'Seine Full does not work for you, email support@inseine.co.uk within **14
 days** of purchase and you will be refunded. No reasoning is required.
 
 Refunds are processed through Lemon Squeezy, who took the payment. Once a refund
