@@ -28,6 +28,7 @@ storage (`chrome.storage.local`). None of it is transmitted anywhere.
 | Downloaded public blocklists for the chosen categories | To decide what to block | Your computer only |
 | A count of consecutive failed PIN attempts, and any lockout time | To slow down guessing | Your computer only |
 | A randomly generated Install ID | To match a paid unlock code to this installation | Your computer only, unless you buy the paid version — see below |
+| Browser Break hours, any extra minutes granted, and the last time seen | To block the browser between the hours you chose, and to notice a changed clock | Your computer only |
 
 The PIN is stored as a PBKDF2-SHA256 hash with a random salt, not as the digits
 themselves.
@@ -61,10 +62,20 @@ is using the browser, and does not distinguish between users.
 
 ## Network requests
 
-In'Seine makes exactly one kind of outbound request during normal use: once
-every 24 hours it downloads public blocklist files from GitHub
-(`raw.githubusercontent.com/blocklistproject/Lists`), for the categories the
-parent has switched on.
+In'Seine contacts one place: GitHub, where the public blocklists are hosted
+(`raw.githubusercontent.com/blocklistproject/Lists`). It does so for two
+reasons.
+
+**Downloading the lists.** Once every 24 hours it fetches the public blocklist
+files for the categories the parent has switched on.
+
+**Checking the clock — only if Browser Break is switched on.** Browser Break
+blocks the browser between hours you set, so it has to know the real time;
+otherwise changing the computer's clock would defeat it. In'Seine reads the
+timestamp that every web server puts on its replies, from the same GitHub
+address, at most once every 30 minutes and only while a schedule is active. If
+Browser Break is off, this never happens. No time server or other third party
+is contacted.
 
 These requests:
 
@@ -76,8 +87,9 @@ GitHub will see that a request was made from your IP address, as it would if you
 opened that file in a browser. Their handling of that is governed by GitHub's
 own privacy policy.
 
-There are no other network requests from the extension. No analytics, no error
-reporting, no third-party scripts, and no web fonts.
+There are no other network requests from the extension, and no other party is
+contacted. No analytics, no error reporting, no third-party scripts, no web
+fonts, and no time server.
 
 ## Buying the paid version
 

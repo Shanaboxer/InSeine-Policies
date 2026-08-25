@@ -44,6 +44,10 @@ several and is not a substitute for supervision.
 In'Seine Full is a **one-off purchase**. There is no subscription, no recurring
 charge, and nothing to cancel.
 
+It adds two things to the free version: blocking sites you name, and Browser
+Break — hours when the browser closes itself, which a parent can extend with
+their PIN at any time. Browser Break is off until you switch it on.
+
 One purchase unlocks the paid features on up to **three computers**. Reissuing
 an unlock code for a computer you have already unlocked is unlimited.
 
@@ -53,7 +57,7 @@ not a licence restriction, and it is described in the Privacy Policy.
 
 ## 5. Refunds and cancellation
 
-If In'Seine Full does not work for you, email support@inseine.co.uk within **14
+If In'Seine Full does not work for you, email support@inseine.co.uk within **30
 days** of purchase and you will be refunded. No reasoning is required.
 
 Refunds are processed through Lemon Squeezy, who took the payment. Once a refund
